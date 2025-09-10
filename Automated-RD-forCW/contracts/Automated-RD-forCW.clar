@@ -265,7 +265,6 @@
         (ok true)
     )
 )
-
 ;; Purchase a license for a creative work
 (define-public (purchase-license
     (work-id uint)
