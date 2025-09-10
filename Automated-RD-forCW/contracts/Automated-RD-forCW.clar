@@ -356,7 +356,6 @@
         (ok true)
     )
 )
-
 ;; Helper function to distribute royalties to collaborators
 (define-private (distribute-collaborator-royalties 
     (work-id uint) 
