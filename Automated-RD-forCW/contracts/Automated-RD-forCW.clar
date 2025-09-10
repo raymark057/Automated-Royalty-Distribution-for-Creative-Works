@@ -119,7 +119,6 @@
         exclusivity: bool
     }
 )
-
 ;; Buyer purchase history
 (define-map buyer-purchases
     { buyer: principal, work-id: uint }
