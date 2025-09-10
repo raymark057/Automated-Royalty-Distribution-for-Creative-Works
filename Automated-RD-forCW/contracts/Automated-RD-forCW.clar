@@ -169,7 +169,6 @@
         (ok true)
     )
 )
-
 ;; Register a new creative work
 (define-public (register-work
     (title (string-ascii 200))
