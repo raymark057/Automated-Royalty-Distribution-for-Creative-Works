@@ -66,7 +66,6 @@
         total-percentage: uint ;; Sum of all percentages for validation
     }
 )
-
 ;; Sales tracking
 (define-map sales
     { sale-id: uint }
