@@ -1,0 +1,19 @@
+[project]
+name = 'Automated-RD-forCW'
+description = ''
+authors = []
+telemetry = true
+cache_dir = '.\.cache'
+requirements = []
+[contracts.Automated-RD-forCW]
+path = 'contracts/Automated-RD-forCW.clar'
+clarity_version = 3
+epoch = 3.1
+[repl.analysis]
+passes = ['check_checker']
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
