@@ -98,7 +98,6 @@
         is-verified: bool
     }
 )
-
 ;; Royalty escrow for delayed distributions
 (define-map royalty-escrow
     { work-id: uint, beneficiary: principal }
