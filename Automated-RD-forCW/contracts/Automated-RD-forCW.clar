@@ -368,7 +368,6 @@
         (ok true)
     )
 )
-
 ;; Distribute royalty to a single collaborator
 (define-private (distribute-single-collaborator-royalty 
     (collab { collaborator: principal, percentage: uint }) 
