@@ -144,7 +144,6 @@
 )
 
 ;; Public Functions
-
 ;; Register as a creator
 (define-public (register-creator 
     (name (string-ascii 100))
