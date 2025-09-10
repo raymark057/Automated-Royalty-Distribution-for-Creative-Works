@@ -238,7 +238,6 @@
         (ok work-id)
     )
 )
-
 ;; Set licensing terms for a work
 (define-public (set-license-terms
     (work-id uint)
