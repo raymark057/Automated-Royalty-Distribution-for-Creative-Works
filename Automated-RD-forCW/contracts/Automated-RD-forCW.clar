@@ -319,7 +319,6 @@
         (ok sale-id)
     )
 )
-
 ;; Distribute royalties for a specific sale
 (define-private (distribute-sale-royalties (sale-id uint))
     (let (
